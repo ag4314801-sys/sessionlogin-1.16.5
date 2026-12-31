@@ -47,7 +47,7 @@ public class LoginScreen extends Screen {
 		sessionField = new TextFieldWidget(this.textRenderer,
 				cx - 100, cy, 200, 20, new LiteralText("Session Input"));
 		sessionField.setMaxLength(32767);
-		sessionField.setSelected(true);
+		sessionField.setTextFieldFocused(true);
 		this.addChild(sessionField);
 
 		loginButton = new ButtonWidget(cx - 100, cy + 25, 64, 20,

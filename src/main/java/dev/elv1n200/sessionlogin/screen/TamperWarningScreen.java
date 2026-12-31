@@ -44,24 +44,24 @@ public class TamperWarningScreen extends Screen {
 		int cx = this.width / 2;
 		int cy = this.height / 2;
 
-		drawCenteredString(matrices, this.textRenderer,
-				"SessionLogin: jar tampering detected",
+		drawCenteredText(matrices, this.textRenderer,
+				new LiteralText("SessionLogin: jar tampering detected"),
 				cx, cy - 80, COLOR_RED);
-		drawCenteredString(matrices, this.textRenderer,
-				"The mod jar's hash changed since the last launch.",
+		drawCenteredText(matrices, this.textRenderer,
+				new LiteralText("The mod jar's hash changed since the last launch."),
 				cx, cy - 60, COLOR_YELLOW);
-		drawCenteredString(matrices, this.textRenderer,
-				"If you just updated the mod, choose Trust.",
+		drawCenteredText(matrices, this.textRenderer,
+				new LiteralText("If you just updated the mod, choose Trust."),
 				cx, cy - 46, COLOR_WHITE);
-		drawCenteredString(matrices, this.textRenderer,
-				"If you did NOT, quit and reinstall from the official source.",
+		drawCenteredText(matrices, this.textRenderer,
+				new LiteralText("If you did NOT, quit and reinstall from the official source."),
 				cx, cy - 32, COLOR_WHITE);
 
-		drawCenteredString(matrices, this.textRenderer,
-				"Recorded: " + shortHash(IntegrityCheck.storedHash()),
+		drawCenteredText(matrices, this.textRenderer,
+				new LiteralText("Recorded: " + shortHash(IntegrityCheck.storedHash())),
 				cx, cy - 10, COLOR_GREY);
-		drawCenteredString(matrices, this.textRenderer,
-				"Current:  " + shortHash(IntegrityCheck.currentHash()),
+		drawCenteredText(matrices, this.textRenderer,
+				new LiteralText("Current:  " + shortHash(IntegrityCheck.currentHash())),
 				cx, cy + 4, COLOR_GREY);
 	}
 

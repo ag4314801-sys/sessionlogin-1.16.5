@@ -30,7 +30,7 @@ public class AddOfflineAccountScreen extends Screen {
 		nameField = new TextFieldWidget(this.textRenderer,
 				cx - 100, cy, 200, 20, new LiteralText("Username"));
 		nameField.setMaxLength(16);
-		nameField.setSelected(true);
+		nameField.setTextFieldFocused(true);
 		this.addChild(nameField);
 
 		this.addButton(new ButtonWidget(cx - 100, cy + 25, 97, 20,

@@ -38,7 +38,7 @@ public class EditAccountScreen extends Screen {
 		nameField = new TextFieldWidget(this.textRenderer,
 				cx - 100, cy - 40, 200, 20, new LiteralText("New Username"));
 		nameField.setMaxLength(16);
-		nameField.setSelected(true);
+		nameField.setTextFieldFocused(true);
 		this.addChild(nameField);
 
 		skinUrlField = new TextFieldWidget(this.textRenderer,

@@ -34,7 +34,7 @@ public class UnlockScreen extends Screen {
 		pwField.setMaxLength(128);
 		pwField.setRenderTextProvider((s, i) ->
 				new LiteralText(maskStars(s.length())).asOrderedText());
-		pwField.setSelected(true);
+		pwField.setTextFieldFocused(true);
 		this.addChild(pwField);
 
 		this.addButton(new ButtonWidget(cx - 100, cy + 25, 97, 20,
