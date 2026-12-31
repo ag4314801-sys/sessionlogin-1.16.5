@@ -1,0 +1,13 @@
+{
+	"required": true,
+	"package": "dev.elv1n200.sessionlogin.mixin",
+	"compatibilityLevel": "JAVA_8",
+	"client": [
+		"MultiplayerScreenMixin",
+		"MinecraftClientMixin",
+		"ClientBrandRetrieverMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
